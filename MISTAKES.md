@@ -1,22 +1,22 @@
 # 错题与复习
 
-## 正式 Lesson 1（2026-10-31）
-| 题号 | 题目目标 | 用户答案 | 正确答案 | 复习点 |
-|---|---|---|---|---|
-| 1 | 找 /æ/ 单词：cake/name/flag/late | A cake | C flag | a 的短元音 /æ/ |
-| 2 | 找 /æ/ 单词：gate/plate/snake/stamp | C snake | D stamp | Magic E 与闭音节 |
-| 4 | 找 /eɪ/ 单词：clap/flame/black/snack | D snack | B flame | a_e 常发 /eɪ/ |
+## Lesson 4（进行中）
+- 第6题：问哪个单词 u 发 /juː/；选择 C trunk，正确 B cube。trunk /trʌŋk/，cube /kjuːb/。
+- 第8题：问哪个单词 u 发 /uː/；选择 D cute，正确 C flute。cute /kjuːt/，flute /fluːt/。
+- 第4题初版存在多解（tune 与 rude 均可 /uː/），已作废，不计错题。
 
-第3题 trap、第5题 frame、第6题 mad→made 答对。第7题尚未作答，不计分。
+## Lesson 2
+- 第5题 fin/fine 发音变化方向判断错误；正确 /ɪ/ → /aɪ/。
+- 第10题 bright/bridge 等辨音：选择 A bright，正确 C bridge；bridge /brɪdʒ/。
 
-## 第十轮摸底已确认错题
-1. Those three boys rode bikes every day. → Those three boys ride bikes every day.（复数主语、现在的日常习惯）
-2. These students doesn't have cars. → These students don't have cars.（复数主语用don't）
-3. Does your friend studies every day? → Does your friend study every day?（Does后用原形）
+## Lesson 1
+- 第1题选择 cake，正确 flag。
+- 第2题选择 snake，正确 stamp。
+- 第4题选择 snack，正确 flame。
 
-## 其他易错点
-- 第三人称单数：cooks、opens、studies。
-- have/has：复数主语用have；第三人称单数用has。
-- /æ/与/ʌ/：文字音标识别已有改善，真实听辨仍待测试。
+## 第十轮摸底
+1. Those three boys rode bikes every day. → Those three boys ride bikes every day.
+2. These students doesn't have cars. → These students don't have cars.
+3. Does your friend studies every day? → Does your friend study every day?
 
-复习时记录题目、用户答案、正确答案和规则。
+后续复习重点：/ʌ/、/juː/、/uː/ 的区分及 Magic E 的例外。
