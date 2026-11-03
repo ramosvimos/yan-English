@@ -1,22 +1,27 @@
 # 错题与复习
 
-## Lesson 4（进行中）
-- 第6题：问哪个单词 u 发 /juː/；选择 C trunk，正确 B cube。trunk /trʌŋk/，cube /kjuːb/。
-- 第8题：问哪个单词 u 发 /uː/；选择 D cute，正确 C flute。cute /kjuːt/，flute /fluːt/。
-- 第4题初版存在多解（tune 与 rude 均可 /uː/），已作废，不计错题。
+## Lesson 6（进行中）
+- 第1题：问 /eɪ/；选择 B bread /brɛd/，正确 C train /treɪn/。注意 ea 与 ai 的区别。
+- 第2至5题全部答对；第6题尚未作答。
 
-## Lesson 2
-- 第5题 fin/fine 发音变化方向判断错误；正确 /ɪ/ → /aɪ/。
-- 第10题 bright/bridge 等辨音：选择 A bright，正确 C bridge；bridge /brɪdʒ/。
+## Lesson 5（7/10）
+- 第4题：选择 C heavy /ˈhɛvi/，正确 D beach /biːtʃ/；ea 的 /ɛ/ 与 /iː/。
+- 第6题：选择 A clean /kliːn/，正确 C ready /ˈrɛdi/。
+- 第9题：选择 A break /breɪk/，正确 C threat /θrɛt/；ea 也可能发 /eɪ/。
 
-## Lesson 1
-- 第1题选择 cake，正确 flag。
-- 第2题选择 snake，正确 stamp。
-- 第4题选择 snack，正确 flame。
+## Lesson 4（8/10）
+- 第6题：选择 C trunk /trʌŋk/，正确 B cube /kjuːb/。
+- 第8题：选择 D cute /kjuːt/，正确 C flute /fluːt/。
+- 第4题初版多解，已作废；替换题作为巩固题。
 
-## 第十轮摸底
-1. Those three boys rode bikes every day. → Those three boys ride bikes every day.
-2. These students doesn't have cars. → These students don't have cars.
-3. Does your friend studies every day? → Does your friend study every day?
+## Lesson 2（8/10）
+- 第5题 fin/fine 方向判断错误；正确 /ɪ/ → /aɪ/。
+- 第10题选择 A bright，正确 C bridge /brɪdʒ/。
 
-后续复习重点：/ʌ/、/juː/、/uː/ 的区分及 Magic E 的例外。
+## Lesson 1（7/10）
+- 第1题选择 cake，正确 flag；第2题选择 snake，正确 stamp；第4题选择 snack，正确 flame。
+
+## 摸底阶段
+- 复数主语用动词原形；don't/doesn't；Does 后用动词原形。
+
+后续重点复习 ea 的 /ɛ/、/iː/、/eɪ/，以及 /ʌ/、/juː/、/uː/ 的区别。
