@@ -1,13 +1,12 @@
-# 下一步：Lesson 9 第1题（尚未开始）
+# 下一步：Lesson 10 第1题（尚未开始）
 
-截至2026-11-08：Lesson 1–8 已完成，累计67/80（83.75%）。Lesson 8 为9/10（90%）。
+截至2026-11-08：Lesson 1–9 均已完成，累计75/90（83.3%）。Lesson 9 为8/10（80%）。
 
-## Lesson 9：be 动词与普通动词综合辨别
-- Are you happy? / Do you like music?
-- Is she a teacher? / Does she teach English?
-- Yes, I am. / Yes, I do.
-- No, she isn't. / No, she doesn't.
+## Lesson 10：日常生活英语——句子理解与应用
+- What do you do?（你做什么工作？）
+- Where do you live?（你住在哪里？）
+- Are you busy today?（你今天忙吗？）
+- What time do you get up?（你几点起床？）
+- 同时巩固 be 动词和 do/does 的区别，特别针对 Lesson 9 第3题和第8题。
 
-重点针对 Lesson 8 第7题：Do they speak English? → Yes, they do.，避免误答 are。
-
-下一次从 Lesson 9 第1题开始。一次一题，A/B/C/D，先回答再公布音标和解析。
+下一次从 Lesson 10 第1题开始。一次一题，A/B/C/D，先回答再公布音标与解析。
