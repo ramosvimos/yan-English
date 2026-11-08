@@ -48,3 +48,11 @@
 - 规则：he/she/it 的普通动词肯定句通常加 -s/-es/-ies；does/doesn't 后用动词原形。
 - 简短回答：Do they...? → Yes, they do.；Does she...? → No, she doesn't.
 - 第7题将 Yes, they do. 错选为 Yes, they are.；下一课重点区分 be 与 do/does。
+
+
+## Lesson 9 完结（8/10）——be 动词与普通动词综合辨别
+- be 动词：Is she happy? / Are they students? / My sister isn't tired.
+- 普通动词：Does she speak Chinese? / Do they study English? / She doesn't like apples.
+- 简短回答：Is he...? → No, he isn't.；Does she...? → Yes, she does.；Do they...? → Yes, they do.
+- 错题：第3题将 Does 误选 Is；第8题将 isn't 误选 doesn't。
+- 下一课 Lesson 10：生活场景中的句子理解，继续巩固语法辨别。
