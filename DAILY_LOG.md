@@ -36,3 +36,10 @@
 - 第8题：My sister ___ tired. 误选 doesn't，正确 isn't。
 - 需要继续区分 be 动词与 do/does，尤其是形容词作表语和普通动词作谓语的情况。
 - 已完成9课累计75/90（83.3%）；下次 Lesson 10 第1题。
+
+
+## 2026-11-08：Lesson 10 完成
+- 10题全部答对（100%）。作答依次：B、A、A、B、C、C、B、A、C、D。
+- 内容：What do you do? / Where do you live? / What time do you get up? / Are you busy today? / What do you like to do in your free time? / Does your brother work on Sundays? / How do you go to work? / When do you have lunch? / Why are you tired? / How do you go to school?
+- 无新增错题。下一阶段从选择理解过渡到自主组织简单句子，同时继续复习 be 与 do/does。
+- 已完成10课累计85/100（85%）；下次 Lesson 11 第1题。
