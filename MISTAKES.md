@@ -43,3 +43,8 @@
 - 第8题：My sister ___ tired. 选择 A doesn't，正确 C isn't。tired 为形容词，使用 be 动词：My sister isn't tired。
 - 对照：Is she happy? / Does she speak Chinese?；She isn't tired. / She doesn't work.
 - 后续复习重点：先识别谓语类型，再选择 be 或 do/does。
+
+
+## Lesson 10（10/10，2026-11-08）
+- 本课无新增错题。
+- 后续巩固：把 What/Where/When/How/Why 问句从识别选择题过渡到独立回答；继续注意 be 动词与 do/does 的区别。
