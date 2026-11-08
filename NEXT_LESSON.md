@@ -1,14 +1,10 @@
-# 下一步：Lesson 6 第6题（尚未作答）
+# 下一步：Lesson 8 第1题（尚未开始）
 
-当前 Lesson 6：已完成5题，4/5（80%）。
+截至2026-11-08：Lesson 1–7 均已完成，累计58/70（82.9%）。Lesson 6 为9/10，Lesson 7 为10/10。
 
-题目：下面哪个单词包含 /juː/ 发音？
+## Lesson 8：一般现在时（Simple Present Tense）
+- I work. / She works.
+- They don't work. / Does he work?
+- 重点：第三人称单数动词加 -s，以及 do/does 的选择。
 
-A. moon
-B. blue
-C. music
-D. food
-
-批改用答案：C。**用户回答前不要透露。**
-
-后续：继续 Lesson 6 综合复习，重点混合测试 A/E/I/O/U 与常见字母组合；一次一题，回答后才显示选项音标。
+下一次从 Lesson 8 第1题开始。一次一题，A/B/C/D，回答后才公布答案、音标和讲解。
