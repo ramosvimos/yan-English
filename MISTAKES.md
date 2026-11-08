@@ -30,3 +30,9 @@
 ## 2026-11-08 补充
 - Lesson 6 最终9/10：仅第1题误选 bread /brɛd/，正确 train /treɪn/；后续第2至10题均正确。
 - Lesson 7 最终10/10：无新增错题。后续应重点检验一般现在时动词第三人称单数和 do/does。
+
+
+## Lesson 8（9/10，2026-11-08）
+- 第7题：Do they speak English? Yes, they ___. 误选 B are，正确 D do。
+- 规则：Do they...? → Yes, they do.；Are they...? → Yes, they are.；Does she...? → Yes, she does.；Is she...? → Yes, she is.
+- Lesson 9 重点安排 be 动词与普通动词疑问句、简短回答的对比。
