@@ -28,3 +28,14 @@
 
 ## 出题规则
 每次一题；作答前不在候选单词旁标音标；答后解释。避免重复题与多解题。
+
+
+## Lesson 6 完结（9/10）
+- 五个元音及字母组合综合辨音；仅第1题误选 bread /brɛd/，正确 train /treɪn/。
+
+## Lesson 7 完结（10/10）——基础句型
+- I am a student. / She is my friend. / They are students.
+- My brother is a doctor. / My parents are at home.
+- He is not tired. / Are you ready? / Yes, she is.
+- 规律：I am；he/she/it is；you/we/they are；be + not 构成否定句；be 提前构成一般疑问句。
+- 下一课：一般现在时，第三人称单数和 do/does。
