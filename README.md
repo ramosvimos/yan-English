@@ -35,3 +35,9 @@
 - Lesson 8：9/10（90%），已完成。主题：一般现在时，第三人称单数 -s/-es/-ies、don't/doesn't、Do/Does 疑问句和简短回答。
 - 唯一错题为第7题：Do they speak English? 应回答 Yes, they do.，误选 are。
 - 已完成8课：67/80（83.75%）。下一课 Lesson 9：be 动词与普通动词综合辨别。
+
+
+## 最新进度（2026-11-08，Lesson 9 完成）
+- Lesson 9：8/10（80%），已完成。主题：be 动词与普通动词的疑问句、否定句及简短回答。
+- 错题：第3题误选 Is，正确 Does（Does she speak Chinese?）；第8题误选 doesn't，正确 isn't（My sister isn't tired.）。
+- 已完成9课：75/90（83.3%）。下一课 Lesson 10：日常生活英语句子理解与应用。
