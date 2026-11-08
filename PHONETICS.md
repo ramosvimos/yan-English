@@ -39,3 +39,12 @@
 - He is not tired. / Are you ready? / Yes, she is.
 - 规律：I am；he/she/it is；you/we/they are；be + not 构成否定句；be 提前构成一般疑问句。
 - 下一课：一般现在时，第三人称单数和 do/does。
+
+
+## Lesson 8 完结（9/10）——一般现在时
+- 肯定句：I drink；She studies；He goes。
+- 否定句：She doesn't like；They don't play。
+- 疑问句：Does he like...?；Does your brother study...?
+- 规则：he/she/it 的普通动词肯定句通常加 -s/-es/-ies；does/doesn't 后用动词原形。
+- 简短回答：Do they...? → Yes, they do.；Does she...? → No, she doesn't.
+- 第7题将 Yes, they do. 错选为 Yes, they are.；下一课重点区分 be 与 do/does。
