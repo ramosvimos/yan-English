@@ -56,3 +56,17 @@
 - 简短回答：Is he...? → No, he isn't.；Does she...? → Yes, she does.；Do they...? → Yes, they do.
 - 错题：第3题将 Does 误选 Is；第8题将 isn't 误选 doesn't。
 - 下一课 Lesson 10：生活场景中的句子理解，继续巩固语法辨别。
+
+
+## Lesson 10 完结（10/10）——日常英语问句与应答
+- What do you do? → I am a teacher.
+- Where do you live? → I live in Los Angeles.
+- What time do you get up? → I get up at seven o'clock.
+- Are you busy today? → Yes, I am.
+- What do you like to do in your free time? → I like reading books.
+- Does your brother work on Sundays? → No, he doesn't.
+- How do you go to work? → I go to work by bus.
+- When do you have lunch? → I have lunch at twelve.
+- Why are you tired? → Because I worked all day.
+- How do you go to school? → I go by bike.
+- Lesson 10 全对；下一课从句子理解逐步过渡到自主表达。
