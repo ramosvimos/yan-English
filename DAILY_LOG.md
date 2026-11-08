@@ -20,3 +20,11 @@
 - Lesson 7：10题全部答对（100%）。答案依次为 C、B、D、C、D、C、D、C、D、D。
 - Lesson 7 内容：I am；She is；They are；You are；单数和复数主语；be 动词否定句；一般疑问句及简短回答。
 - 七节正式课合计：58/70（82.9%）。下一课为 Lesson 8 一般现在时。
+
+
+## 2026-11-08：Lesson 8 完成
+- 10题答对9题（90%）。答案依次：B、C、D、B、C、B、B（错，正确D）、C、B、D。
+- 第7题 Do they speak English? Yes, they ___. 选择 B are，正确 D do。
+- 掌握：第三人称单数、否定句 don't/doesn't、疑问句 Do/Does、动词原形。
+- 待加强：be 动词和 do/does 的简短回答区别。
+- 已完成8课累计67/80（83.75%）；下次 Lesson 9 第1题。
