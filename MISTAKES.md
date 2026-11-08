@@ -36,3 +36,10 @@
 - 第7题：Do they speak English? Yes, they ___. 误选 B are，正确 D do。
 - 规则：Do they...? → Yes, they do.；Are they...? → Yes, they are.；Does she...? → Yes, she does.；Is she...? → Yes, she is.
 - Lesson 9 重点安排 be 动词与普通动词疑问句、简短回答的对比。
+
+
+## Lesson 9（8/10，2026-11-08）
+- 第3题：___ she speak Chinese? 选择 A Is，正确 D Does。speak 为普通动词；第三人称单数的一般现在时疑问句用 Does + 主语 + 动词原形。
+- 第8题：My sister ___ tired. 选择 A doesn't，正确 C isn't。tired 为形容词，使用 be 动词：My sister isn't tired。
+- 对照：Is she happy? / Does she speak Chinese?；She isn't tired. / She doesn't work.
+- 后续复习重点：先识别谓语类型，再选择 be 或 do/does。
