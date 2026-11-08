@@ -1,12 +1,12 @@
-# 下一步：Lesson 10 第1题（尚未开始）
+# 下一步：Lesson 11 第1题（尚未开始）
 
-截至2026-11-08：Lesson 1–9 均已完成，累计75/90（83.3%）。Lesson 9 为8/10（80%）。
+截至2026-11-08：Lesson 1–10 已完成，累计85/100（85%）。Lesson 10 为10/10（100%）。
 
-## Lesson 10：日常生活英语——句子理解与应用
-- What do you do?（你做什么工作？）
-- Where do you live?（你住在哪里？）
-- Are you busy today?（你今天忙吗？）
-- What time do you get up?（你几点起床？）
-- 同时巩固 be 动词和 do/does 的区别，特别针对 Lesson 9 第3题和第8题。
+## Lesson 11：日常英语对话与自主表达
+- 自我介绍：My name is...
+- 工作与学习：I work... / I study...
+- 日常习惯：I usually...
+- 简单问答：Do you...? / Are you...?
+- 逐步减少选项依赖，增加自主组织句子的练习，但尊重用户既定偏好：一次一题，先答后讲。
 
-下一次从 Lesson 10 第1题开始。一次一题，A/B/C/D，先回答再公布音标与解析。
+下一次从 Lesson 11 第1题开始。
