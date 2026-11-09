@@ -48,3 +48,10 @@
 ## Lesson 10（10/10，2026-11-08）
 - 本课无新增错题。
 - 后续巩固：把 What/Where/When/How/Why 问句从识别选择题过渡到独立回答；继续注意 be 动词与 do/does 的区别。
+
+
+## Lesson 11（8/10，2026-11-09）
+- 第5题：中文“我每天晚上学习英语”，选择 C I am study English every evening，正确 A I study English every evening。日常习惯使用一般现在时：I + 动词原形。
+- 第9题：中文“你现在正在看电视吗”，选择 A Do you watching TV now?，正确 C Are you watching TV now?。现在进行时疑问句结构：Am/Is/Are + 主语 + 动词-ing。
+- 对照：Do you watch TV every day?（习惯）/ Are you watching TV now?（正在发生）。
+- 后续复习：不要混用 do + -ing 或 be + 动词原形。
