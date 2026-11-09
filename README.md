@@ -47,3 +47,9 @@
 - Lesson 10：10/10（100%），已完成。主题：日常英语问句理解与应答（What、Where、When、How、Why）、交通、工作、兴趣和简短回答。
 - 本课无错题；答对选择题不等于已经掌握自主表达，下一阶段增加句子组织练习。
 - 已完成10课：85/100（85%）。下一课 Lesson 11：日常英语对话与自主表达。
+
+
+## 最新进度（2026-11-09，Lesson 11 完成）
+- Lesson 11：8/10（80%），已完成。主题：自我介绍、日常习惯、一般现在时与现在进行时。
+- 错题：第5题误选 I am study English every evening（正确 I study English every evening）；第9题误选 Do you watching TV now?（正确 Are you watching TV now?）。
+- 已完成11课：93/110（84.5%）。下一课 Lesson 12：一般现在时与现在进行时专项强化。
