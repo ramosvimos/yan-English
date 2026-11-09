@@ -80,3 +80,9 @@
 - 第5题错误：I am study English every evening；第9题错误：Do you watching TV now?
 - 对照：Do you watch...?（习惯）与 Are you watching...?（正在进行）。
 - 下一课专项强化时态结构与疑问句。
+
+
+## Lesson 12（进行中，2/2）——一般现在时与现在进行时专项强化
+- 第1题：Look! The children are playing in the park. 复数 children 搭配 are + playing。
+- 第2题：Does your sister usually walk to school? 第三人称单数一般现在时疑问句用 Does + 动词原形。
+- 第3题待答：___ you listening to music right now? 重点 Do/Does 与 Am/Is/Are 的区分。
