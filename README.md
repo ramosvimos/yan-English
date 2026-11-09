@@ -53,3 +53,10 @@
 - Lesson 11：8/10（80%），已完成。主题：自我介绍、日常习惯、一般现在时与现在进行时。
 - 错题：第5题误选 I am study English every evening（正确 I study English every evening）；第9题误选 Do you watching TV now?（正确 Are you watching TV now?）。
 - 已完成11课：93/110（84.5%）。下一课 Lesson 12：一般现在时与现在进行时专项强化。
+
+
+## 最新进度（2026-11-09，Lesson 12 进行中）
+- Lesson 1–11 已完成：93/110（84.5%）。
+- Lesson 12：已回答2题，2/2（100%）；第3题尚未作答。
+- 已回答全部正式课程题目：95/112（84.8%）；Lesson 12 不计为已完成课程。
+- Lesson 12 第1题选择 C are playing，正确；第2题选择 B Does，正确。
