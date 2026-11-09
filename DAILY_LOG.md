@@ -52,3 +52,10 @@
 - 掌握：My name is...；I am a student；usually + 一般现在时；第三人称单数 goes；现在进行时 am/is/are + -ing。
 - 后续强化一般现在时和现在进行时的结构，尤其是疑问句。
 - 11课累计93/110（84.5%）；下一次 Lesson 12 第1题。
+
+
+## 2026-11-09：Lesson 12 进行中
+- 第1题 Look! The children ___ in the park. 选择 C are playing，正确。
+- 第2题 ___ your sister usually walk to school? 选择 B Does，正确。
+- 已答2题，2/2（100%）；第3题 ___ you listening to music right now? 尚未回答。
+- 已完成11课93/110；含 Lesson 12 已答题累计95/112（84.8%）。
