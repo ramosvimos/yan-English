@@ -43,3 +43,12 @@
 - 内容：What do you do? / Where do you live? / What time do you get up? / Are you busy today? / What do you like to do in your free time? / Does your brother work on Sundays? / How do you go to work? / When do you have lunch? / Why are you tired? / How do you go to school?
 - 无新增错题。下一阶段从选择理解过渡到自主组织简单句子，同时继续复习 be 与 do/does。
 - 已完成10课累计85/100（85%）；下次 Lesson 11 第1题。
+
+
+## 2026-11-09：Lesson 11 完成
+- 10题答对8题（80%）。作答依次：C、B、C、B、C（错，正确A）、C、D、B、A（错，正确C）、B。
+- 第5题：我每天晚上学习英语。误选 I am study English every evening；正确 I study English every evening。
+- 第9题：你现在正在看电视吗？误选 Do you watching TV now?；正确 Are you watching TV now?
+- 掌握：My name is...；I am a student；usually + 一般现在时；第三人称单数 goes；现在进行时 am/is/are + -ing。
+- 后续强化一般现在时和现在进行时的结构，尤其是疑问句。
+- 11课累计93/110（84.5%）；下一次 Lesson 12 第1题。
