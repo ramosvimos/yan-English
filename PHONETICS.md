@@ -70,3 +70,13 @@
 - Why are you tired? → Because I worked all day.
 - How do you go to school? → I go by bike.
 - Lesson 10 全对；下一课从句子理解逐步过渡到自主表达。
+
+
+## Lesson 11 完结（8/10）——一般现在时与现在进行时
+- 自我介绍：My name is Anna. / I am a student.
+- 日常习惯：I usually have breakfast at 8 a.m. / She usually goes to work by bus. / They usually run in the morning.
+- 一般现在时：I study English every evening.
+- 现在进行时：I am studying English now. / She is cooking dinner now. / Are you watching TV now?
+- 第5题错误：I am study English every evening；第9题错误：Do you watching TV now?
+- 对照：Do you watch...?（习惯）与 Are you watching...?（正在进行）。
+- 下一课专项强化时态结构与疑问句。
