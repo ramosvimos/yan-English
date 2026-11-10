@@ -55,3 +55,9 @@
 - 第9题：中文“你现在正在看电视吗”，选择 A Do you watching TV now?，正确 C Are you watching TV now?。现在进行时疑问句结构：Am/Is/Are + 主语 + 动词-ing。
 - 对照：Do you watch TV every day?（习惯）/ Are you watching TV now?（正在发生）。
 - 后续复习：不要混用 do + -ing 或 be + 动词原形。
+
+
+## Lesson 12（进行中，2026-11-10）
+- 第4题：My father usually ___ dinner at home, but today he is eating at a restaurant. 选择 A eat，正确 B eats。
+- 原因：My father = he，第三人称单数一般现在时肯定句用 eats；today he is eating 是现在进行时。
+- 后续复习：He/She/It + 动词第三人称单数形式；对照 am/is/are + 动词-ing。
