@@ -59,3 +59,13 @@
 - 第2题 ___ your sister usually walk to school? 选择 B Does，正确。
 - 已答2题，2/2（100%）；第3题 ___ you listening to music right now? 尚未回答。
 - 已完成11课93/110；含 Lesson 12 已答题累计95/112（84.8%）。
+
+
+## 2026-11-10：Lesson 12 阶段进度
+- 第3题：___ you listening to music right now? 选择 C Are，正确。
+- 第4题：My father usually ___ dinner at home... 选择 A eat，错误；正确 B eats。
+- 第5题：She usually drinks tea..., but she is drinking coffee now. 选择 C，正确。
+- 第6题：Is your mother cooking now? 选择 B，正确。
+- 加上此前第1、2题，本课已答6题，5题正确，1题错误（83.3%）。
+- 第7题否定句练习尚未作答。
+- 已完成11课93/110；包括 Lesson 12 已答题，累计98/116（84.5%）。
