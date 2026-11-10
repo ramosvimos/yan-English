@@ -86,3 +86,11 @@
 - 第1题：Look! The children are playing in the park. 复数 children 搭配 are + playing。
 - 第2题：Does your sister usually walk to school? 第三人称单数一般现在时疑问句用 Does + 动词原形。
 - 第3题待答：___ you listening to music right now? 重点 Do/Does 与 Am/Is/Are 的区分。
+
+
+## Lesson 12 进度更新（2026-11-10，5/6）
+- 第3题：Are you listening to music right now?（正在进行的疑问句）正确。
+- 第4题：My father usually eats dinner at home.（第三人称单数）误选 eat，正确 eats。
+- 第5题：She usually drinks tea, but she is drinking coffee now. 正确。
+- 第6题：Is your mother cooking now? 正确。
+- 第7题尚未回答：现在进行时否定句 They aren't watching TV now.
