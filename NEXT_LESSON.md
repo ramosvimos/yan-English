@@ -1,16 +1,16 @@
-# 下一步：Lesson 12 第3题（尚未作答）
+# 下一步：Lesson 12 第7题（尚未作答）
 
-截至2026-11-09：Lesson 1–11 已完成，累计93/110（84.5%）。Lesson 12 已答2题，2/2（100%）。
+截至2026-11-10：Lesson 1–11 已完成93/110（84.5%）。Lesson 12 已答6题，5/6（83.3%）。
 
 ## 待回答题目
-___ you listening to music right now?
-中文：你现在正在听音乐吗？
+中文：他们现在没有在看电视。
+请选择正确的英文句子：
 
-A. Do
-B. Does
-C. Are
-D. Is
+A. They don't watching TV now.
+B. They aren't watch TV now.
+C. They doesn't watch TV now.
+D. They aren't watching TV now.
 
-批改用答案：C。用户回答前不要公布答案或选项音标。
+批改用答案：D。用户回答前不要公布答案或选项音标。
 
-继续一次一题，回答后讲解并进入第4题。重点复习一般现在时与现在进行时的疑问句。
+下次从第7题继续；每次一题，先回答后讲解。完成第10题再汇总 Lesson 12。
