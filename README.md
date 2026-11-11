@@ -67,3 +67,9 @@
 - Lesson 12 已回答6题，5/6（83.3%），第7题尚未作答。
 - 本课第4题误选 A eat，正确 B eats：My father usually eats dinner at home。
 - 全部已回答正式课程题目合计98/116（84.5%）；Lesson 12 尚未完成。
+
+
+## 最新进度（2026-11-11，Lesson 12 完成）
+- Lesson 12：9/10（90%），已完成。主题：一般现在时与现在进行时专项强化。
+- 本课唯一错题：第4题 My father usually eat，正确 My father usually eats（第三人称单数）。
+- 已完成12课：102/120（85%）。下一课 Lesson 13：一般过去时（Simple Past Tense）。
