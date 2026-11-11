@@ -61,3 +61,9 @@
 - 第4题：My father usually ___ dinner at home, but today he is eating at a restaurant. 选择 A eat，正确 B eats。
 - 原因：My father = he，第三人称单数一般现在时肯定句用 eats；today he is eating 是现在进行时。
 - 后续复习：He/She/It + 动词第三人称单数形式；对照 am/is/are + 动词-ing。
+
+
+## Lesson 12 最终结果（9/10，2026-11-11）
+- 唯一错题第4题：My father usually ___ dinner at home. 选择 A eat，正确 B eats。
+- 规则：My father 相当于 he；一般现在时肯定句中用 eats。
+- 第7至10题均答对；下一课进入一般过去时，仍需定期复习第三人称单数。
