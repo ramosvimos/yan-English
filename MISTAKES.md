@@ -67,3 +67,10 @@
 - 唯一错题第4题：My father usually ___ dinner at home. 选择 A eat，正确 B eats。
 - 规则：My father 相当于 he；一般现在时肯定句中用 eats。
 - 第7至10题均答对；下一课进入一般过去时，仍需定期复习第三人称单数。
+
+
+## Lesson 13（2026-11-12）
+- 第2题：She ___ to school yesterday. 选择 A goes；正确 B went。
+- 原因：yesterday 是过去时间标记；goes 是一般现在时第三人称单数，go 的过去式是不规则形式 went。
+- 复习对照：She goes to school every day. / She went to school yesterday.
+- 本课其余9题正确，最终9/10（90%）。
