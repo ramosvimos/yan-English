@@ -78,3 +78,18 @@
 - 第10题：She usually walks to work, but today she is taking the bus. 选择 C，正确。
 - 本课10题9题正确（90%）；第4题误选 eat，正确 eats；第5至10题连续6题正确。
 - 已完成12课累计102/120（85%）。下一次 Lesson 13 第1题：一般过去时。
+
+
+## 2026-11-12：Lesson 13 完成（9/10）
+1. I watched TV last night. D，正确。
+2. She went to school yesterday. 选择 A goes，错误；正确 B went。
+3. We ate pizza last night. C，正确。
+4. I didn't go to work yesterday. D，正确。
+5. Did you watch a movie yesterday? C，正确。
+6. They were very tired yesterday. B，正确。
+7. She wasn't at home yesterday. C，正确。
+8. Did your father cook dinner last night? B，正确。
+9. He drinks coffee every day, but yesterday he drank tea. C，正确。
+10. Why didn't you go to school yesterday? D，正确。
+- 本课9/10（90%），累计13课111/130（85.4%）。
+- 下一课 Lesson 14：不规则动词及日常对话。
