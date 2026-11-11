@@ -69,3 +69,12 @@
 - 加上此前第1、2题，本课已答6题，5题正确，1题错误（83.3%）。
 - 第7题否定句练习尚未作答。
 - 已完成11课93/110；包括 Lesson 12 已答题，累计98/116（84.5%）。
+
+
+## 2026-11-11：Lesson 12 完成
+- 第7题：They aren't watching TV now. 选择 D，正确。
+- 第8题：Listen! Someone is knocking at the door. 选择 C，正确。
+- 第9题：My brother plays football every weekend, but he is playing basketball today. 选择 D，正确。
+- 第10题：She usually walks to work, but today she is taking the bus. 选择 C，正确。
+- 本课10题9题正确（90%）；第4题误选 eat，正确 eats；第5至10题连续6题正确。
+- 已完成12课累计102/120（85%）。下一次 Lesson 13 第1题：一般过去时。
