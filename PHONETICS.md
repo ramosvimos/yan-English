@@ -103,3 +103,11 @@
 - 第10题：She usually walks to work, but today she is taking the bus.（第三人称单数与现在进行时）正确。
 - 本课唯一错误：My father usually eat → eats。
 - 下一课：一般过去时规则 -ed 与常见不规则过去式。
+
+
+## Lesson 13：一般过去时发音与词形（2026-11-12）
+- watch → watched /wɑːtʃt/，-ed 发 /t/。
+- go → went /wɛnt/；eat → ate /eɪt/；drink → drank /dræŋk/。
+- was /wʌz/ 或弱读 /wəz/；were /wɝː/；wasn't /ˈwɑːzənt/（美式发音因口音有所差异）。
+- didn't /ˈdɪdənt/ + 动词原形；Did you watch...? /dɪd juː wɑːtʃ/。
+- Lesson 13 已完成9/10，重点巩固 go → went。
