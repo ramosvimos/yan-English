@@ -94,3 +94,12 @@
 - 第5题：She usually drinks tea, but she is drinking coffee now. 正确。
 - 第6题：Is your mother cooking now? 正确。
 - 第7题尚未回答：现在进行时否定句 They aren't watching TV now.
+
+
+## Lesson 12 完结（9/10，2026-11-11）——一般现在时与现在进行时
+- 第7题：They aren't watching TV now.（现在进行时否定句）正确。
+- 第8题：Listen! Someone is knocking at the door.（someone + is）正确。
+- 第9题：My brother plays football every weekend, but he is playing basketball today.（习惯与当前动作）正确。
+- 第10题：She usually walks to work, but today she is taking the bus.（第三人称单数与现在进行时）正确。
+- 本课唯一错误：My father usually eat → eats。
+- 下一课：一般过去时规则 -ed 与常见不规则过去式。
