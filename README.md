@@ -73,3 +73,10 @@
 - Lesson 12：9/10（90%），已完成。主题：一般现在时与现在进行时专项强化。
 - 本课唯一错题：第4题 My father usually eat，正确 My father usually eats（第三人称单数）。
 - 已完成12课：102/120（85%）。下一课 Lesson 13：一般过去时（Simple Past Tense）。
+
+
+## 最新进度（2026-11-12）
+- Lesson 13 已完成：一般过去时（Simple Past Tense），9/10（90%）。
+- Lesson 1–13 累计：111/130（85.4%）。
+- Lesson 13 唯一错题：第2题 She ___ to school yesterday，选择 goes，正确 went（go → went）。
+- 下一课：Lesson 14，一般过去时强化——不规则动词与日常对话。
