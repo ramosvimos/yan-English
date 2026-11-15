@@ -93,3 +93,18 @@
 10. Why didn't you go to school yesterday? D，正确。
 - 本课9/10（90%），累计13课111/130（85.4%）。
 - 下一课 Lesson 14：不规则动词及日常对话。
+
+
+## 2026-11-15：Lesson 14 完成（9/10）
+1. I saw my friend at the supermarket yesterday. B，正确。
+2. She bought a new phone last week. C，正确。
+3. We had breakfast at 8 a.m. yesterday. D，正确。
+4. He didn't buy anything yesterday. 选择 B buys，错误；正确 C buy。
+5. Did you see your friend yesterday? B，正确。
+6. They drank coffee this morning. C，正确。
+7. Did you have breakfast this morning? Yes, I did. C，正确。
+8. Where did you go yesterday? A，正确。
+9. She usually drinks coffee, but yesterday she drank tea. C，正确。
+10. She didn't buy anything yesterday because she didn't have any money. C，正确。
+- 本课9/10（90%），累计14课120/140（85.7%）。
+- 下一课 Lesson 15：一般过去时肯定句、否定句与疑问句专项复习。
