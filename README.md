@@ -80,3 +80,10 @@
 - Lesson 1–13 累计：111/130（85.4%）。
 - Lesson 13 唯一错题：第2题 She ___ to school yesterday，选择 goes，正确 went（go → went）。
 - 下一课：Lesson 14，一般过去时强化——不规则动词与日常对话。
+
+
+## 最新进度（2026-11-15）
+- Lesson 14 已完成：一般过去时强化——不规则动词与日常对话，9/10（90%）。
+- Lesson 1–14 累计：120/140（85.7%）。
+- Lesson 14 唯一错题：第4题 He didn't ___ anything yesterday，误选 buys，正确 buy；didn't 后用动词原形。
+- 下一课：Lesson 15，一般过去时专项复习（肯定句、否定句与疑问句）。
