@@ -74,3 +74,10 @@
 - 原因：yesterday 是过去时间标记；goes 是一般现在时第三人称单数，go 的过去式是不规则形式 went。
 - 复习对照：She goes to school every day. / She went to school yesterday.
 - 本课其余9题正确，最终9/10（90%）。
+
+
+## Lesson 14（2026-11-15）
+- 第4题：He didn't ___ anything yesterday. 选择 B buys；正确 C buy。
+- 原因：didn't 已经标记过去，后面的动词必须用原形 buy，而非 buys 或 bought。
+- 对照：He buys things every week. / He bought something yesterday. / He didn't buy anything yesterday.
+- 本课其余9题正确，最终9/10（90%）。Lesson 15 重点复习 did/didn't + 动词原形。
