@@ -111,3 +111,12 @@
 - was /wʌz/ 或弱读 /wəz/；were /wɝː/；wasn't /ˈwɑːzənt/（美式发音因口音有所差异）。
 - didn't /ˈdɪdənt/ + 动词原形；Did you watch...? /dɪd juː wɑːtʃ/。
 - Lesson 13 已完成9/10，重点巩固 go → went。
+
+
+## Lesson 14：不规则动词发音与句型（2026-11-15）
+- see /siː/ → saw /sɔː/。
+- buy /baɪ/ → bought /bɔt/，gh 不发音。
+- have /hæv/ → had /hæd/。
+- drink /drɪŋk/ → drank /dræŋk/。
+- did /dɪd/；didn't /ˈdɪdənt/；did/didn't 后使用动词原形。
+- Lesson 14：9/10；错题 didn't buys → didn't buy。
