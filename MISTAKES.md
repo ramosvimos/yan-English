@@ -81,3 +81,11 @@
 - 原因：didn't 已经标记过去，后面的动词必须用原形 buy，而非 buys 或 bought。
 - 对照：He buys things every week. / He bought something yesterday. / He didn't buy anything yesterday.
 - 本课其余9题正确，最终9/10（90%）。Lesson 15 重点复习 did/didn't + 动词原形。
+
+
+## Lesson 15（2026-11-17）
+- 第1题：She didn't ___ breakfast yesterday. 选择 B eats；正确 C eat。
+- 第4题：My brother didn't ___ TV last night. 选择 B watches；正确 D watch。
+- 共性：didn't 已经表示过去，后面普通动词必须用原形，不能用第三人称单数形式。
+- 对照：She eats / She ate / She didn't eat；He watches / He watched / He didn't watch。
+- 第5–10题连续6题正确，本课8/10（80%）。Lesson 16 可穿插复习 did/didn't + 原形。
