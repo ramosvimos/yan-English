@@ -87,3 +87,11 @@
 - Lesson 1–14 累计：120/140（85.7%）。
 - Lesson 14 唯一错题：第4题 He didn't ___ anything yesterday，误选 buys，正确 buy；didn't 后用动词原形。
 - 下一课：Lesson 15，一般过去时专项复习（肯定句、否定句与疑问句）。
+
+
+## 最新进度（2026-11-17）
+- Lesson 15 已完成：一般过去时专项复习（肯定句、否定句与疑问句），8/10（80%）。
+- Lesson 1–15 累计：128/150（85.3%）。
+- Lesson 15 错题：第1题 didn't eats → didn't eat；第4题 didn't watches → didn't watch。
+- 第5～10题连续6题正确，did/didn't + 动词原形有所改善。
+- 下一课：Lesson 16，一般过去时日常对话——用英语描述昨天做了什么。
