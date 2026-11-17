@@ -120,3 +120,11 @@
 - drink /drɪŋk/ → drank /dræŋk/。
 - did /dɪd/；didn't /ˈdɪdənt/；did/didn't 后使用动词原形。
 - Lesson 14：9/10；错题 didn't buys → didn't buy。
+
+
+## Lesson 15：过去时句型与发音（2026-11-17）
+- didn't /ˈdɪdənt/；eat /iːt/；eats /iːts/；ate /eɪt/。
+- watch /wɑːtʃ/；watches /ˈwɑːtʃɪz/；watched /wɑːtʃt/。
+- go /ɡoʊ/ → went /wɛnt/；buy /baɪ/ → bought /bɔt/。
+- 关键句型：She didn't eat breakfast yesterday. / My brother didn't watch TV last night.
+- Lesson 15：8/10；重点继续巩固 didn't + 动词原形。
