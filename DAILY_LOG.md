@@ -108,3 +108,18 @@
 10. She didn't buy anything yesterday because she didn't have any money. C，正确。
 - 本课9/10（90%），累计14课120/140（85.7%）。
 - 下一课 Lesson 15：一般过去时肯定句、否定句与疑问句专项复习。
+
+
+## 2026-11-17：Lesson 15 完成（8/10）
+1. She didn't eat breakfast yesterday. 选择 B eats，错误；正确 C eat。
+2. Did he go to the supermarket yesterday? C，正确。
+3. They bought a new car last month. C，正确。
+4. My brother didn't watch TV last night. 选择 B watches，错误；正确 D watch。
+5. She didn't go to school yesterday. C，正确。
+6. He didn't eat breakfast this morning. D，正确。
+7. Did she buy a new dress yesterday? C，正确。
+8. He went to the park yesterday, but he didn't play football. B，正确。
+9. Did they eat dinner last night? No, they didn't. C，正确。
+10. She didn't go to work yesterday because she was sick. B，正确。
+- 本课8/10（80%），第5–10题连续6题正确；累计15课128/150（85.3%）。
+- 下一课 Lesson 16：一般过去时日常对话。
