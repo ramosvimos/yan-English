@@ -103,3 +103,11 @@
 - Lesson 16 唯一错题：第9题 I ___ home at 7 p.m.，误选 get，正确 got；get → got。
 - 本课 didn't + 动词原形的第5、8、10题均正确。
 - 下一课：Lesson 17，一般过去时综合复习与真实生活对话。
+
+
+## 最新进度（2026-11-22）
+- Lesson 17 已完成：一般过去时综合复习与真实生活对话，9/10（90%）。
+- Lesson 1–17 累计：146/170（85.9%）。
+- Lesson 17 唯一错题：第10题 I ___ dinner at home, but I didn't ___ TV，误选 have / watch，正确 had / watch。
+- 本课第1–9题连续9题正确，didn't + 动词原形表现稳定。
+- 下一课：Lesson 18，过去时与现在时综合对比。
