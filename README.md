@@ -95,3 +95,11 @@
 - Lesson 15 错题：第1题 didn't eats → didn't eat；第4题 didn't watches → didn't watch。
 - 第5～10题连续6题正确，did/didn't + 动词原形有所改善。
 - 下一课：Lesson 16，一般过去时日常对话——用英语描述昨天做了什么。
+
+
+## 最新进度（2026-11-21）
+- Lesson 16 已完成：一般过去时日常对话，9/10（90%）。
+- Lesson 1–16 累计：137/160（85.6%）。
+- Lesson 16 唯一错题：第9题 I ___ home at 7 p.m.，误选 get，正确 got；get → got。
+- 本课 didn't + 动词原形的第5、8、10题均正确。
+- 下一课：Lesson 17，一般过去时综合复习与真实生活对话。
