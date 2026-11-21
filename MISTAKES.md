@@ -89,3 +89,10 @@
 - 共性：didn't 已经表示过去，后面普通动词必须用原形，不能用第三人称单数形式。
 - 对照：She eats / She ate / She didn't eat；He watches / He watched / He didn't watch。
 - 第5–10题连续6题正确，本课8/10（80%）。Lesson 16 可穿插复习 did/didn't + 原形。
+
+
+## Lesson 16（2026-11-21）
+- 第9题：When did you get home yesterday? — I ___ home at 7 p.m. 选择 A get；正确 C got。
+- 原因：问句 did 后用原形 get，肯定回答描述昨天到家，用过去式 got。
+- 对照：When did you get home? / I got home at 7 p.m.
+- 本课其余9题正确，最终9/10（90%）；didn't + 原形相关题目正确。
