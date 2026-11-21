@@ -138,3 +138,18 @@
 10. I had dinner at home, but I didn't watch TV. D，正确。
 - 本课9/10（90%），累计16课137/160（85.6%）。
 - 下一课 Lesson 17：一般过去时综合复习与真实生活对话。
+
+
+## 2026-11-22：Lesson 17 完成（9/10）
+1. I got home at 8 p.m. C，正确。
+2. No, I didn't go shopping. I stayed at home. C，正确。
+3. I saw a movie with my friends. D，正确。
+4. What did you eat for dinner yesterday? B，正确。
+5. No, I didn't cook. I ate dinner at a restaurant. C，正确。
+6. Who did you meet at the party last night? B，正确。
+7. Last Sunday, I went to the park, met my friends, and had lunch with them. D，正确。
+8. No, she didn't go to work because she was sick. D，正确。
+9. I went to the supermarket and bought some food. C，正确。
+10. I had dinner at home, but I didn't watch TV because I was tired. 选择 C have/watch，错误；正确 D had/watch。
+- 本课9/10（90%），累计17课146/170（85.9%）。
+- 下一课 Lesson 18：过去时与现在时综合对比。
