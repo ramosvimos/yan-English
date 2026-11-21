@@ -137,3 +137,11 @@
 - cooked /kʊkt/：-ed 发 /t/。
 - 关键句型：When did you get home yesterday? / I got home at 7 p.m.
 - Lesson 16：9/10；下一课继续复习 get → got。
+
+
+## Lesson 17：过去时综合发音（2026-11-22）
+- have /hæv/ → had /hæd/；get /ɡet/ → got /ɡɑt/。
+- go /ɡoʊ/ → went /wɛnt/；see /siː/ → saw /sɔ/；meet /miːt/ → met /mɛt/；buy /baɪ/ → bought /bɔt/。
+- stay /steɪ/ → stayed /steɪd/；cook /kʊk/ → cooked /kʊkt/。
+- 关键句：I had dinner at home, but I didn't watch TV because I was tired.
+- Lesson 17：9/10；下一课巩固 have → had。
