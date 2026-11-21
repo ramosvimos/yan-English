@@ -123,3 +123,18 @@
 10. She didn't go to work yesterday because she was sick. B，正确。
 - 本课8/10（80%），第5–10题连续6题正确；累计15课128/150（85.3%）。
 - 下一课 Lesson 16：一般过去时日常对话。
+
+
+## 2026-11-21：Lesson 16 完成（9/10）
+1. I went to the supermarket and bought some fruit. D，正确。
+2. She went to the beach with her friends. C，正确。
+3. I met my old teacher at the park. D，正确。
+4. I bought a new pair of shoes. C，正确。
+5. No, I didn't see him. D，正确。
+6. I went home and cooked dinner. B，正确。
+7. He met his friends and had lunch with them. B，正确。
+8. No, I didn't buy anything. D，正确。
+9. I got home at 7 p.m. 选择 A get，错误；正确 C got。
+10. I had dinner at home, but I didn't watch TV. D，正确。
+- 本课9/10（90%），累计16课137/160（85.6%）。
+- 下一课 Lesson 17：一般过去时综合复习与真实生活对话。
