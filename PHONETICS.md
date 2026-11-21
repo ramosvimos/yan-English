@@ -128,3 +128,12 @@
 - go /ɡoʊ/ → went /wɛnt/；buy /baɪ/ → bought /bɔt/。
 - 关键句型：She didn't eat breakfast yesterday. / My brother didn't watch TV last night.
 - Lesson 15：8/10；重点继续巩固 didn't + 动词原形。
+
+
+## Lesson 16：过去时日常对话发音（2026-11-21）
+- get /ɡet/ → got /ɡɑt/（美式）。
+- meet /miːt/ → met /met/；go /ɡoʊ/ → went /went/。
+- buy /baɪ/ → bought /bɔt/；have /hæv/ → had /hæd/。
+- cooked /kʊkt/：-ed 发 /t/。
+- 关键句型：When did you get home yesterday? / I got home at 7 p.m.
+- Lesson 16：9/10；下一课继续复习 get → got。
