@@ -96,3 +96,10 @@
 - 原因：问句 did 后用原形 get，肯定回答描述昨天到家，用过去式 got。
 - 对照：When did you get home? / I got home at 7 p.m.
 - 本课其余9题正确，最终9/10（90%）；didn't + 原形相关题目正确。
+
+
+## Lesson 17（2026-11-22）
+- 第10题：I ___ dinner at home, but I didn't ___ TV because I was tired. 选择 C have / watch；正确 D had / watch。
+- 原因：过去时肯定句 I had dinner 使用 have 的过去式 had；否定句 didn't watch 使用动词原形 watch。
+- 对照：I have dinner every day. / I had dinner last night. / I didn't have dinner last night.
+- 本课第1–9题连续正确，最终9/10（90%）。Lesson 18 继续巩固 have → had 与现在时/过去时对比。
