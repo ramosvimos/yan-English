@@ -1,9 +1,8 @@
-# 下一步：Lesson 16 第1题（尚未开始）
+# 下一步：Lesson 17 第1题（尚未开始）
 
-截至2026-11-17：Lesson 1–15 已完成，累计128/150（85.3%）。Lesson 15：8/10（80%）；错题 didn't eats、didn't watches。
+截至2026-11-21：Lesson 1–16 已完成，累计137/160（85.6%）。Lesson 16：9/10（90%），唯一错题 get → got。
 
-## Lesson 16：一般过去时日常对话——用英语描述昨天做了什么
-- 重点：What did you do yesterday? / Where did you go? / Who did you meet? / What did you buy?
-- 示例：I went shopping and bought some food.
-- 穿插巩固 did/didn't + 动词原形；过去时肯定句使用动词过去式。
-- 从 Lesson 16 第1题开始，一次一题，A/B/C/D 四选一；用户作答前不公布正确答案或选项音标；作答后立即批改、给出音标、解释、更新成绩并继续下一题。
+## Lesson 17：一般过去时综合复习与真实生活对话
+- 重点：描述昨天的完整经历；区分过去时肯定句、否定句与疑问句；巩固 get → got、go → went 等不规则动词。
+- 结合日常对话练习 What/Where/When/Who + did。
+- 从 Lesson 17 第1题开始，一次一题，A/B/C/D 四选一；用户回答前不公布答案或选项音标；作答后立即批改、给出音标、解释、更新成绩并继续下一题。
