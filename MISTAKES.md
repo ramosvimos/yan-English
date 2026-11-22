@@ -103,3 +103,10 @@
 - 原因：过去时肯定句 I had dinner 使用 have 的过去式 had；否定句 didn't watch 使用动词原形 watch。
 - 对照：I have dinner every day. / I had dinner last night. / I didn't have dinner last night.
 - 本课第1–9题连续正确，最终9/10（90%）。Lesson 18 继续巩固 have → had 与现在时/过去时对比。
+
+
+## Lesson 18（2026-11-22）
+- 第2题：He usually ___ coffee, but yesterday he ___ coffee. 选择 C doesn't drinks / didn't drink；正确 A doesn't drink / didn't drink。
+- 原因：doesn't 后必须使用普通动词原形 drink，不能用第三人称单数 drinks；didn't 后也用 drink。
+- 对照：He drinks coffee. / He doesn't drink coffee. / He didn't drink coffee yesterday.
+- 本课第5、9题均正确应用此规则；最终9/10（90%）。
