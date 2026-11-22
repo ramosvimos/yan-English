@@ -168,3 +168,17 @@
 10. She usually has dinner at home, but yesterday she had dinner at a restaurant because she didn't have time to cook. D，正确。
 - 本课9/10（90%）；累计18课155/180（86.1%）。
 - 下一课 Lesson 19：一般现在时、现在进行时与一般过去时综合对比。
+
+
+## 2026-11-22：Lesson 19 完成（9/10）
+1. She usually drinks coffee, but right now she is drinking tea. Yesterday she drank orange juice. B，正确。
+2. He usually doesn't watch TV, but he isn't watching TV right now. He didn't watch TV yesterday either. A，正确。
+3. Does she work every day? Is she working now? Did she work yesterday? 选择 A Do / Is / Did，错误；正确 C Does / Is / Did。
+4. My brother usually walks to school, but today he is taking the bus. Yesterday he went to school by car. C，正确。
+5. She usually doesn't eat meat, but she isn't eating meat right now. She didn't eat meat yesterday either. A，正确。
+6. Does your sister usually cook dinner? Is she cooking now? Did she cook dinner yesterday? C，正确。
+7. My father usually watches TV, but right now he is reading a book. Yesterday he saw a movie. B，正确。
+8. They usually play football, but today they are playing basketball. Yesterday they played tennis. A，正确。
+9. She usually doesn't drink coffee, but she isn't drinking coffee right now. She didn't drink coffee yesterday either. C，正确。
+10. My mother usually cooks dinner, but right now she is eating at a restaurant. Yesterday she cooked dinner at home. D，正确。
+- 本课9/10（90%），累计19课164/190（86.3%）。下一课 Lesson 20。
