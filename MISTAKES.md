@@ -110,3 +110,10 @@
 - 原因：doesn't 后必须使用普通动词原形 drink，不能用第三人称单数 drinks；didn't 后也用 drink。
 - 对照：He drinks coffee. / He doesn't drink coffee. / He didn't drink coffee yesterday.
 - 本课第5、9题均正确应用此规则；最终9/10（90%）。
+
+
+## Lesson 19（2026-11-22）
+- 第3题：___ she work every day? ___ she working now? ___ she work yesterday? 选择 A Do / Is / Did；正确 C Does / Is / Did。
+- 原因：she 为第三人称单数，一般现在时疑问句用 Does + 主语 + 动词原形；现在进行时用 Is + 主语 + -ing；一般过去时用 Did + 主语 + 原形。
+- 对照：Does she work? / Is she working? / Did she work?
+- 第6题同类练习已答对；本课9/10（90%）。
