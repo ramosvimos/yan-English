@@ -153,3 +153,18 @@
 10. I had dinner at home, but I didn't watch TV because I was tired. 选择 C have/watch，错误；正确 D had/watch。
 - 本课9/10（90%），累计17课146/170（85.9%）。
 - 下一课 Lesson 18：过去时与现在时综合对比。
+
+
+## 2026-11-22：Lesson 18 完成（9/10）
+1. She usually has breakfast at 8 a.m., but yesterday she had breakfast at 10 a.m. D，正确。
+2. He usually doesn't drink coffee, but yesterday he didn't drink coffee. 选择 C doesn't drinks / didn't drink，错误；正确 A doesn't drink / didn't drink。
+3. Does she work every day? And did she work yesterday? B，正确。
+4. My father usually goes to work by car, but yesterday he took the bus. D，正确。
+5. She doesn't eat meat, and she didn't eat meat yesterday. C，正确。
+6. They usually have dinner at home, but last night they ate at a restaurant. A，正确。
+7. Does your brother play football every weekend? And did he play football last Sunday? D，正确。
+8. My sister usually goes to school at 7 a.m., but yesterday she went at 8 a.m. C，正确。
+9. He doesn't like coffee, and he didn't drink any coffee yesterday. B，正确。
+10. She usually has dinner at home, but yesterday she had dinner at a restaurant because she didn't have time to cook. D，正确。
+- 本课9/10（90%）；累计18课155/180（86.1%）。
+- 下一课 Lesson 19：一般现在时、现在进行时与一般过去时综合对比。
