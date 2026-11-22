@@ -117,3 +117,18 @@
 - 原因：she 为第三人称单数，一般现在时疑问句用 Does + 主语 + 动词原形；现在进行时用 Is + 主语 + -ing；一般过去时用 Did + 主语 + 原形。
 - 对照：Does she work? / Is she working? / Did she work?
 - 第6题同类练习已答对；本课9/10（90%）。
+
+
+## Lesson 20–24 错题补充（2026-11-22）
+- L20 Q2 Neither of the two students ___ English very well：选 speak，传统考试选 speaks；现代英语复数搭配也可见，出题应避免歧义。
+- L20 Q3 Each of the students ___ a dictionary：选 have，正确 has。
+- L20 Q4 Everyone in the classroom ___ ready：选 are，正确 is。
+- L20 Q9 I ___ this movie twice, but my brother ___ it yesterday：选 see/has watched，正确 have seen/watched。
+- L21 Q8 She ___ to school yesterday：选 doesn't go，正确 didn't go。
+- L21 Q9 He usually ___ coffee...：选 doesn't drinks，正确 doesn't drink；doesn't/didn't 后用原形。
+- L22 Q10 He ___ his keys yesterday, but he ___ already found them：选 has lost/did，正确 lost/has。
+- L23 Q2 She ___ her homework two hours ago：选 has finished，正确 finished。
+- L23 Q8 since 2021 误选 for；Q10 since we were children 误选 for。规则：since + 起点/从句，for + 时长。
+- L24 Q4 He ___ in this company for five years, but he left last month：选 has worked，正确 worked；过去结束用一般过去时。
+- L22 初版Q5（has lived... but moved away）有语义问题，已作废，替换题正确，不计为错题。
+- 重点复习：doesn't/didn't + 原形；ago/yesterday/last + 一般过去时；since/for；for + 时长但动作结束用过去时。
