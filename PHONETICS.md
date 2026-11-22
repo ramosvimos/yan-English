@@ -145,3 +145,11 @@
 - stay /steɪ/ → stayed /steɪd/；cook /kʊk/ → cooked /kʊkt/。
 - 关键句：I had dinner at home, but I didn't watch TV because I was tired.
 - Lesson 17：9/10；下一课巩固 have → had。
+
+
+## Lesson 18：时态对比与发音（2026-11-22）
+- have /hæv/，has /hæz/，had /hæd/。
+- drink /drɪŋk/，drinks /drɪŋks/，drank /dræŋk/。
+- doesn't /ˈdʌzənt/，didn't /ˈdɪdənt/；两者后接普通动词原形。
+- go /ɡoʊ/，goes /ɡoʊz/，went /wɛnt/；take /teɪk/ → took /tʊk/。
+- Lesson 18：9/10；下一课对比一般现在时、现在进行时、一般过去时。
