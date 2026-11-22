@@ -111,3 +111,11 @@
 - Lesson 17 唯一错题：第10题 I ___ dinner at home, but I didn't ___ TV，误选 have / watch，正确 had / watch。
 - 本课第1–9题连续9题正确，didn't + 动词原形表现稳定。
 - 下一课：Lesson 18，过去时与现在时综合对比。
+
+
+## 最新进度（2026-11-22，Lesson 18 完成）
+- Lesson 18：一般现在时与一般过去时综合对比，9/10（90%）。
+- Lesson 1–18 累计：155/180（86.1%）。
+- 唯一错题：第2题 He usually ___ coffee, but yesterday he ___ coffee，误选 doesn't drinks / didn't drink；正确 doesn't drink / didn't drink。
+- Lesson 18 第5、9题已正确应用 doesn't + 动词原形。
+- 下一课：Lesson 19，一般现在时、现在进行时与一般过去时综合对比。
