@@ -182,3 +182,13 @@
 9. She usually doesn't drink coffee, but she isn't drinking coffee right now. She didn't drink coffee yesterday either. C，正确。
 10. My mother usually cooks dinner, but right now she is eating at a restaurant. Yesterday she cooked dinner at home. D，正确。
 - 本课9/10（90%），累计19课164/190（86.3%）。下一课 Lesson 20。
+
+
+## 2026-11-22：Lesson 20–24 完成，开始 Lesson 25
+- Lesson 20：6/10。错题Q2 Neither of ... speak→speaks（传统考试规则）；Q3 Each of ... have→has；Q4 Everyone are→is；Q9 see / has watched→have seen / watched（twice与yesterday）。
+- Lesson 21：8/10。Q1–7正确；Q8 doesn't go→didn't go（yesterday）；Q9 doesn't drinks→doesn't drink；Q10正确。用户反馈集中主谓一致练习效果不佳，已改回基础时态渐进学习。
+- Lesson 22：9/10。Q1–9正确；原Q5选项有语义缺陷作废并重新出题（修正版答对）；Q10误选 has lost / did，正确 lost / has（yesterday/already）。
+- Lesson 23：7/10。Q2误选 has finished / has，正确 finished / has（two hours ago）；Q8误选 for，正确 since 2021；Q10误选 for，正确 since we were children。其余正确。
+- Lesson 24：9/10。Q4误选 has worked，正确 worked（工作五年但上月离职）；其余九题正确，含Q10同类题。
+- Lesson 1–24累计203/240（84.6%）。Lesson 25 Q1尚未作答：The manager ___ the report yesterday, and he ___ already sent it to the director. A has finished/did; B finished/has; C finishes/have; D finishing/had。正确B（仅在作答后告知）。
+- 用户目标：2027年广东工业大学成人高等教育学位英语，100天备考；一题一答，讲解中文+美式IPA，兼顾四级与阅读。
