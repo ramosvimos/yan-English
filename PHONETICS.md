@@ -153,3 +153,10 @@
 - doesn't /ˈdʌzənt/，didn't /ˈdɪdənt/；两者后接普通动词原形。
 - go /ɡoʊ/，goes /ɡoʊz/，went /wɛnt/；take /teɪk/ → took /tʊk/。
 - Lesson 18：9/10；下一课对比一般现在时、现在进行时、一般过去时。
+
+
+## Lesson 19：三种时态与疑问句发音（2026-11-22）
+- does /dʌz/，is /ɪz/，did /dɪd/；Does she work? / Is she working? / Did she work?
+- drink /drɪŋk/，drinks /drɪŋks/，drinking /ˈdrɪŋkɪŋ/，drank /dræŋk/。
+- watch /wɑtʃ/，watches /ˈwɑtʃɪz/，watching /ˈwɑtʃɪŋ/，watched /wɑtʃt/。
+- Lesson 19：9/10；下一课重点复习 Do/Does/Did/Am/Is/Are。
