@@ -119,3 +119,10 @@
 - 唯一错题：第2题 He usually ___ coffee, but yesterday he ___ coffee，误选 doesn't drinks / didn't drink；正确 doesn't drink / didn't drink。
 - Lesson 18 第5、9题已正确应用 doesn't + 动词原形。
 - 下一课：Lesson 19，一般现在时、现在进行时与一般过去时综合对比。
+
+
+## 最新进度（2026-11-22，Lesson 19 完成）
+- Lesson 19：一般现在时、现在进行时与一般过去时综合对比，9/10（90%）。
+- Lesson 1–19 累计：164/190（86.3%）。
+- 唯一错题：第3题 Do / Is / Did，正确 Does / Is / Did；第三人称单数 she 的一般现在时疑问句用 Does。
+- 第6题同类题已正确作答；下一课 Lesson 20：三种时态综合测试与真实生活对话。
