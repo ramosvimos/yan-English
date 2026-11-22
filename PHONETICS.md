@@ -160,3 +160,12 @@
 - drink /drɪŋk/，drinks /drɪŋks/，drinking /ˈdrɪŋkɪŋ/，drank /dræŋk/。
 - watch /wɑtʃ/，watches /ˈwɑtʃɪz/，watching /ˈwɑtʃɪŋ/，watched /wɑtʃt/。
 - Lesson 19：9/10；下一课重点复习 Do/Does/Did/Am/Is/Are。
+
+
+## Lesson 20–24 发音与语法补充（2026-11-22）
+- neither /ˈniːðɚ/；each /iːtʃ/；everyone /ˈevriwʌn/；has /hæz/；have /hæv/。
+- doesn't /ˈdʌzənt/ + 原形；didn't /ˈdɪdənt/ + 原形。
+- since /sɪns/ + 起点或过去时从句；for /fər/ + 时长；ago /əˈɡoʊ/ + 过去时。
+- live /lɪv/ → lived /lɪvd/；work /wɝːk/ → worked /wɝːkt/；finish /ˈfɪnɪʃ/ → finished /ˈfɪnɪʃt/。
+- lose /luːz/ → lost /lɔst/；find /faɪnd/ → found /faʊnd/；buy /baɪ/ → bought /bɔt/；see /siː/ → saw /sɔ/ → seen /siːn/。
+- have been to（去过，已回来）与 have gone to（去了，通常未回来）；has lived（持续至今）与 lived（已结束）。
