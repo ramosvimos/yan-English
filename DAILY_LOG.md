@@ -192,3 +192,10 @@
 - Lesson 24：9/10。Q4误选 has worked，正确 worked（工作五年但上月离职）；其余九题正确，含Q10同类题。
 - Lesson 1–24累计203/240（84.6%）。Lesson 25 Q1尚未作答：The manager ___ the report yesterday, and he ___ already sent it to the director. A has finished/did; B finished/has; C finishes/have; D finishing/had。正确B（仅在作答后告知）。
 - 用户目标：2027年广东工业大学成人高等教育学位英语，100天备考；一题一答，讲解中文+美式IPA，兼顾四级与阅读。
+
+
+## 2026-11-25 同步：Lesson 25–27
+- Lesson 25（11月23–24日）：7/10；作答 A B B B A C A A A C。错Q1 has finished/did→finished/has；Q5 has lived→lived（上月搬走）；Q8 studies/have prepared→study/are preparing。累计210/250。
+- Lesson 26（11月24日）：8/10；作答 D C A D C B C A D B。错Q7 have conducted→are conducting（right now）；Q9 is changing→has changed（over the past twenty years）。累计218/260。
+- Lesson 27（11月24–25日）：9/10；作答 A A A D C B D A C B。错Q2 has built→built（last year）。Q5–10将来时、否定、疑问及主将从现均正确。累计227/270（84.1%）。
+- Lesson 28 Q1 已出未答；下一步 be going to + 原形，穿插旧时态及考试词汇。
