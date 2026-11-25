@@ -169,3 +169,11 @@
 - live /lɪv/ → lived /lɪvd/；work /wɝːk/ → worked /wɝːkt/；finish /ˈfɪnɪʃ/ → finished /ˈfɪnɪʃt/。
 - lose /luːz/ → lost /lɔst/；find /faɪnd/ → found /faʊnd/；buy /baɪ/ → bought /bɔt/；see /siː/ → saw /sɔ/ → seen /siːn/。
 - have been to（去过，已回来）与 have gone to（去了，通常未回来）；has lived（持续至今）与 lived（已结束）。
+
+
+## Lesson 25–27 发音与词汇（2026-11-25）
+- build /bɪld/ → built /bɪlt/；teach /tiːtʃ/ → taught /tɔt/；leave /liːv/ → left /left/；take /teɪk/ → took /tʊk/ → taken /ˈteɪkən/。
+- conduct /kənˈdʌkt/（动词）；experiment /ɪkˈsperəmənt/；obtain /əbˈteɪn/；information /ˌɪnfɚˈmeɪʃən/；technology /tekˈnɑlədʒi/；improve /ɪmˈpruːv/。
+- government /ˈɡʌvɚnmənt/；measure /ˈmeʒɚ/；environment /ɪnˈvaɪrənmənt/；attend /əˈtend/；appointment /əˈpɔɪntmənt/；promise /ˈprɑmɪs/。
+- will /wɪl/；won't /woʊnt/；will/won't + 原形；Will + 主语 + 原形？
+- 短语：take measures, protect the environment, obtain information, conduct an experiment, attend a meeting, prepare for an exam。
