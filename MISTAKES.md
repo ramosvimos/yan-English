@@ -132,3 +132,13 @@
 - L24 Q4 He ___ in this company for five years, but he left last month：选 has worked，正确 worked；过去结束用一般过去时。
 - L22 初版Q5（has lived... but moved away）有语义问题，已作废，替换题正确，不计为错题。
 - 重点复习：doesn't/didn't + 原形；ago/yesterday/last + 一般过去时；since/for；for + 时长但动作结束用过去时。
+
+
+## Lesson 25–27 错题（2026-11-25）
+- L25 Q1 The manager ___ the report yesterday, and he ___ already sent it to the director：A has finished/did→B finished/has。明确过去时间用过去式；did 后用原形。
+- L25 Q5 She ___ in this city for ten years, but she moved to Beijing last month：A has lived→B lived。已结束的经历用一般过去时。
+- L25 Q8 The students usually ___ in the library, but they ___ for an exam in the classroom now：A studies/have prepared→D study/are preparing。复数主语及正在发生的动作。
+- L26 Q7 The researchers ___ an important experiment in the laboratory right now：C have conducted→D are conducting。
+- L26 Q9 Technology ___ our daily lives in many ways over the past twenty years：D is changing→C has changed。
+- L27 Q2 The university ___ a new teaching building last year：A has built→C built。
+- 复习重点：last year/yesterday/ago 与过去时；over the past ... 与现在完成时；right now/at the moment 与现在进行时；for 时长须结合是否结束判断。
