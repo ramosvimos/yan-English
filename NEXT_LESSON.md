@@ -1,18 +1,17 @@
-# 下一步：Lesson 29 第1题（待出题）
+# 下一步：Lesson 29 第10题（已出，尚未作答）
 
-截至2026-11-27，完成28课，235/280（83.9%）；Lesson 28 8/10。
+截至2026-11-27，完成28课，Lesson 29 已答9题正确7题，累计242/289（83.7%）。
 
-## 目标与教学约定
-- 2027年广东工业大学成人高考非脱产（业余）本科学位英语为主，CET-4为辅；100天备考窗口。
-- 每课10题，一次一道A/B/C/D；答前不公布答案或音标，答后批改、正确句子的美式IPA、中文解析、词汇和成绩。
-- Lesson 29：五种基础时态综合应用与英文阅读入门；逐步减少中文提示，加入简短段落阅读，不突然加难或集中重复同类题。
-- 重点：已结束的持续经历用一般过去时，for 不自动决定时态；明确过去时间与现在完成时区别；be going to/will + 原形；doesn't/didn't + 原形。
+## 教学约定
+2027广东工业大学成人本科学位英语为主、CET-4为辅，100天备考。每课10题，一次一题A/B/C/D，答前不透露答案及IPA，答后中文解析、美式IPA、词汇、成绩。渐进增加阅读，避免突然加难。复习过去时与现在完成时、for与since、动词原形；新增阅读词义推断。
 
-## 建议第1题（尚未向用户出示）
-The library opened in 2015 and has served the community since then.
-这句话最准确的意思是什么？
-A. 图书馆将在2015年开放。
-B. 图书馆在2015年关闭了。
-C. 图书馆于2015年开放，此后一直为社区服务。
-D. 图书馆只在2015年为社区服务。
-正确C（作答前不公布）。
+## Lesson 29 Q10
+Tom started learning English three months ago. At first, he could only understand a few simple sentences. He has practiced reading every day since then. Now, he can understand short English articles. He plans to continue studying English.
+
+What can we learn from Tom's experience?
+A. Learning English is impossible.
+B. Tom has stopped learning English.
+C. Tom could read English articles before he started learning.
+D. Regular practice can gradually improve English reading skills.
+
+正确D（作答前不公布）。答后总结本课，不把同步请求计为作答。
