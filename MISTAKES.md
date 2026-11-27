@@ -142,3 +142,8 @@
 - L26 Q9 Technology ___ our daily lives in many ways over the past twenty years：D is changing→C has changed。
 - L27 Q2 The university ___ a new teaching building last year：A has built→C built。
 - 复习重点：last year/yesterday/ago 与过去时；over the past ... 与现在完成时；right now/at the moment 与现在进行时；for 时长须结合是否结束判断。
+
+
+## Lesson 28 错题（2026-11-27）
+- Q1 She is going to ___ for the examination this weekend. 选B prepares，正确D prepare。be going to + 动词原形；Q5–7已正确应用。
+- Q8 He ___ at that university for four years, but he graduated last June. 选A has studied，正确B studied。for + 时长并非现在完成时的充分条件；结合毕业这一结束事件判断。Q9–10句意理解均正确。
