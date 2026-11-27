@@ -177,3 +177,9 @@
 - government /ˈɡʌvɚnmənt/；measure /ˈmeʒɚ/；environment /ɪnˈvaɪrənmənt/；attend /əˈtend/；appointment /əˈpɔɪntmənt/；promise /ˈprɑmɪs/。
 - will /wɪl/；won't /woʊnt/；will/won't + 原形；Will + 主语 + 原形？
 - 短语：take measures, protect the environment, obtain information, conduct an experiment, attend a meeting, prepare for an exam。
+
+
+## Lesson 28 发音与词汇（2026-11-27）
+- prepare /prɪˈper/；examination /ɪɡˌzæməˈneɪʃən/；visit /ˈvɪzɪt/；attend /əˈtend/；apply /əˈplaɪ/；introduce /ˌɪntrəˈduːs/；product /ˈprɑdʌkt/。
+- complete /kəmˈpliːt/；project /ˈprɑdʒekt/（名词）；enough /ɪˈnʌf/（gh 发 /f/）；university /ˌjuːnəˈvɝːsəti/；graduate /ˈɡrædʒueɪt/（动词）；graduated /ˈɡrædʒueɪtɪd/；hospital /ˈhɑspɪtəl/；before /bɪˈfɔr/；become /bɪˈkʌm/ → became /bɪˈkeɪm/。
+- 搭配：prepare for an examination, apply for a job, introduce a new product, complete a project, save enough money, graduate from university。
