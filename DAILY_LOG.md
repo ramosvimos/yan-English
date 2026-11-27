@@ -199,3 +199,9 @@
 - Lesson 26（11月24日）：8/10；作答 D C A D C B C A D B。错Q7 have conducted→are conducting（right now）；Q9 is changing→has changed（over the past twenty years）。累计218/260。
 - Lesson 27（11月24–25日）：9/10；作答 A A A D C B D A C B。错Q2 has built→built（last year）。Q5–10将来时、否定、疑问及主将从现均正确。累计227/270（84.1%）。
 - Lesson 28 Q1 已出未答；下一步 be going to + 原形，穿插旧时态及考试词汇。
+
+
+## 2026-11-27：Lesson 28 完成
+- 作答 B C B D C A C A C B；正确 D C B D C A C B C B；8/10（80%），累计235/280（83.9%）。
+- Q1 prepare for the examination；Q2 are going to visit；Q3 isn't going to attend；Q4 Is your sister going to apply；Q5 introduce a new product；Q6 completed/start；Q7 has/buy；Q8 studied（已毕业）；Q9 has worked for ten years（句意理解）；Q10 worked before he became a teacher（句意理解）。
+- Q1错后Q5–7正确使用原形；Q8仍误判已结束的持续经历，Q9–10句意理解正确。下一课逐步减少中文提示，加入短文阅读。
