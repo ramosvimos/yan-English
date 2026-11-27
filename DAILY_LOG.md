@@ -205,3 +205,8 @@
 - 作答 B C B D C A C A C B；正确 D C B D C A C B C B；8/10（80%），累计235/280（83.9%）。
 - Q1 prepare for the examination；Q2 are going to visit；Q3 isn't going to attend；Q4 Is your sister going to apply；Q5 introduce a new product；Q6 completed/start；Q7 has/buy；Q8 studied（已毕业）；Q9 has worked for ten years（句意理解）；Q10 worked before he became a teacher（句意理解）。
 - Q1错后Q5–7正确使用原形；Q8仍误判已结束的持续经历，Q9–10句意理解正确。下一课逐步减少中文提示，加入短文阅读。
+
+
+## 2026-11-27：Lesson 29 进行中
+- Q1–9作答 A B D A C D A A B；正确 C B D A C D A C B。7/9，Q10已出未答。累计242/289。
+- Q1图书馆2015年开放并持续服务，误判过去时；Q2现在进行时；Q3 although；Q4将来时；Q5银行离职创业细节；Q6学习英语原因；Q7 since 2020；Q8 gradually词义误选suddenly；Q9阅读益处主旨。
