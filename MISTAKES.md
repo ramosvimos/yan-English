@@ -147,3 +147,8 @@
 ## Lesson 28 错题（2026-11-27）
 - Q1 She is going to ___ for the examination this weekend. 选B prepares，正确D prepare。be going to + 动词原形；Q5–7已正确应用。
 - Q8 He ___ at that university for four years, but he graduated last June. 选A has studied，正确B studied。for + 时长并非现在完成时的充分条件；结合毕业这一结束事件判断。Q9–10句意理解均正确。
+
+
+## Lesson 29 错题（截至Q9）
+- Q1 The library opened in 2015 and has served the community since then. 选A（将来开放），正确C（2015年开放，此后一直服务社区）。opened为过去式，since then从那时起。Q7同类理解正确。
+- Q8 gradually 误选A Suddenly，正确C Step by step。结合 takes time and effort、practice every day 推断逐渐提高。
