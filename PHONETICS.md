@@ -188,3 +188,10 @@
 ## Lesson 29 词汇（截至Q9）
 - library /ˈlaɪbreri/；community /kəˈmjuːnəti/；serve /sɝːv/；although /ɔlˈðoʊ/；task /tæsk/；business /ˈbɪznəs/；communication /kəˌmjuːnəˈkeɪʃən/；hour /ˈaʊɚ/（h不发音）。
 - gradually /ˈɡrædʒuəli/；suddenly /ˈsʌdənli/；immediately /ɪˈmiːdiətli/；effort /ˈefɚt/；however /haʊˈevɚ/；benefit /ˈbenəfɪt/；structure /ˈstrʌktʃɚ/；article /ˈɑrtɪkəl/；passage /ˈpæsɪdʒ/；mainly /ˈmeɪnli/。
+
+
+## Lesson 29 Q10 与 Lesson 30 Q1–5
+- impossible /ɪmˈpɑsəbəl/；possible /ˈpɑsəbəl/；experience /ɪkˈspɪriəns/；regular /ˈreɡjəlɚ/；gradually /ˈɡrædʒuəli/；continue /kənˈtɪnjuː/。
+- obtain /əbˈteɪn/；get /ɡet/；refuse /rɪˈfjuːz/；necessary /ˈnesəseri/；unnecessary /ʌnˈnesəseri/；opposite /ˈɑpəzɪt/；reduce /rɪˈduːs/；decrease /dɪˈkriːs/；increase /ɪnˈkriːs/（动词）；production /prəˈdʌkʃən/；fail /feɪl/；decide /dɪˈsaɪd/；give up /ɡɪv ʌp/。
+- 搭配：obtain information, reduce costs, reduce pollution, increase efficiency, decide to do, continue doing/to do, give up doing。
+- 朗读偏好：表格英文词汇、短语及中文含义逐项朗读，保留美式IPA，适当放慢英文发音。
