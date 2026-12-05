@@ -152,3 +152,8 @@
 ## Lesson 29 错题（截至Q9）
 - Q1 The library opened in 2015 and has served the community since then. 选A（将来开放），正确C（2015年开放，此后一直服务社区）。opened为过去式，since then从那时起。Q7同类理解正确。
 - Q8 gradually 误选A Suddenly，正确C Step by step。结合 takes time and effort、practice every day 推断逐渐提高。
+
+
+## Lesson 29 Q10 与 Lesson 30 截至Q5
+- L29 Q10 Tom 从只能理解简单句到能读短文，选A Learning English is impossible，正确D Regular practice can gradually improve English reading skills。结合全文变化推断，注意 impossible 与 gradually。L30 Q1 gradually 已答对。
+- L30 Q3 Which word is the opposite of necessary? 选A Important，正确C Unnecessary。opposite 表示反义；un- 否定前缀。
