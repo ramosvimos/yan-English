@@ -210,3 +210,9 @@
 ## 2026-11-27：Lesson 29 进行中
 - Q1–9作答 A B D A C D A A B；正确 C B D A C D A C B。7/9，Q10已出未答。累计242/289。
 - Q1图书馆2015年开放并持续服务，误判过去时；Q2现在进行时；Q3 although；Q4将来时；Q5银行离职创业细节；Q6学习英语原因；Q7 since 2020；Q8 gradually词义误选suddenly；Q9阅读益处主旨。
+
+
+## 2026-12-02 至 12-05：Lesson 29 完成，Lesson 30 进行中
+- L29 Q10 选A，正确D，推断规律练习逐渐提高阅读能力。最终7/10，累计242/290。
+- L30 Q1–5 作答 D B A A D；正确 D B C A D。Q1 gradually、Q2 obtain=get、Q4 reduce=decrease、Q5 continue=keep going 正确；Q3 necessary反义词误选important。4/5，累计246/295。Q6已出未答。
+- 用户要求表格内容朗读：英文词汇、短语和中文含义逐项读出，保留美式音标，适当放慢发音。
