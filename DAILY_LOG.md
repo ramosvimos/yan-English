@@ -216,3 +216,7 @@
 - L29 Q10 选A，正确D，推断规律练习逐渐提高阅读能力。最终7/10，累计242/290。
 - L30 Q1–5 作答 D B A A D；正确 D B C A D。Q1 gradually、Q2 obtain=get、Q4 reduce=decrease、Q5 continue=keep going 正确；Q3 necessary反义词误选important。4/5，累计246/295。Q6已出未答。
 - 用户要求表格内容朗读：英文词汇、短语和中文含义逐项读出，保留美式音标，适当放慢发音。
+
+
+## 2026-12-07：Lesson 30 Q6
+- Q6 选B Impossible，正确；possible反义词，im-前缀。前6题作答 D B A A D B，5/6；累计247/296。Q7已出未答。
