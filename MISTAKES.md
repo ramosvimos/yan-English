@@ -157,3 +157,7 @@
 ## Lesson 29 Q10 与 Lesson 30 截至Q5
 - L29 Q10 Tom 从只能理解简单句到能读短文，选A Learning English is impossible，正确D Regular practice can gradually improve English reading skills。结合全文变化推断，注意 impossible 与 gradually。L30 Q1 gradually 已答对。
 - L30 Q3 Which word is the opposite of necessary? 选A Important，正确C Unnecessary。opposite 表示反义；un- 否定前缀。
+
+
+## 2026-12-07 复习反馈
+- L30 Q6 possible 的反义词 impossible 答对；Q3 opposite 反义词判断错误得到一次正确复习。本次无新增错题。
