@@ -195,3 +195,8 @@
 - obtain /əbˈteɪn/；get /ɡet/；refuse /rɪˈfjuːz/；necessary /ˈnesəseri/；unnecessary /ʌnˈnesəseri/；opposite /ˈɑpəzɪt/；reduce /rɪˈduːs/；decrease /dɪˈkriːs/；increase /ɪnˈkriːs/（动词）；production /prəˈdʌkʃən/；fail /feɪl/；decide /dɪˈsaɪd/；give up /ɡɪv ʌp/。
 - 搭配：obtain information, reduce costs, reduce pollution, increase efficiency, decide to do, continue doing/to do, give up doing。
 - 朗读偏好：表格英文词汇、短语及中文含义逐项朗读，保留美式IPA，适当放慢英文发音。
+
+
+## Lesson 30 Q6（2026-12-07）
+- possible /ˈpɑsəbəl/；impossible /ɪmˈpɑsəbəl/；successful /səkˈsesfəl/；through /θruː/；regular /ˈreɡjəlɚ/。
+- 否定前缀 im-：possible/impossible, polite/impolite, patient/impatient, perfect/imperfect。句型 It is + adjective + to do。
