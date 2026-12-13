@@ -161,3 +161,7 @@
 
 ## 2026-12-07 复习反馈
 - L30 Q6 possible 的反义词 impossible 答对；Q3 opposite 反义词判断错误得到一次正确复习。本次无新增错题。
+
+
+## Lesson 30 Q10（2026-12-13）
+- He usually ___ to work by bus, but yesterday he ___ a taxi because he was late. 选B go/takes，正确A goes/took。He 第三人称单数一般现在时 goes；yesterday 用过去式 took。Q3 necessary反义词错误已记录；原Q8未答即替换，不计错题。
