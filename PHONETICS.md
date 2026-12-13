@@ -200,3 +200,8 @@
 ## Lesson 30 Q6（2026-12-07）
 - possible /ˈpɑsəbəl/；impossible /ɪmˈpɑsəbəl/；successful /səkˈsesfəl/；through /θruː/；regular /ˈreɡjəlɚ/。
 - 否定前缀 im-：possible/impossible, polite/impolite, patient/impatient, perfect/imperfect。句型 It is + adjective + to do。
+
+
+## Lesson 30 Q7–10
+- prefer /prɪˈfɝː/；convenient /kənˈviːniənt/；comfortable /ˈkʌmfɚtəbəl/；homework /ˈhoʊmwɝːk/；read 原形 /riːd/，过去式及过去分词 /red/；go /ɡoʊ/ → goes /ɡoʊz/ → went /went/ → gone /ɡɔn/；take /teɪk/ → took /tʊk/ → taken /ˈteɪkən/；taxi /ˈtæksi/；late /leɪt/。
+- 搭配：prefer to do, prefer A to B, go to work, by bus, take a taxi, be late for work。
