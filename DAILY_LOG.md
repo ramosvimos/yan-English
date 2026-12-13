@@ -220,3 +220,8 @@
 
 ## 2026-12-07：Lesson 30 Q6
 - Q6 选B Impossible，正确；possible反义词，im-前缀。前6题作答 D B A A D B，5/6；累计247/296。Q7已出未答。
+
+
+## 2026-12-13：Lesson 30 完成
+- Q7 C prefer=like better 正确；用户要求恢复之前的基础语法时态教学，原Q8未答即替换，不计成绩。替换Q8 B finished/is reading 正确；Q9 D has worked/will visit 正确；Q10 B go/takes 错，正确A goes/took。
+- 全课作答 D B A A D B C B D B，正确 D B C A D B C B D A；8/10，累计250/300（83.3%）。
